@@ -1,0 +1,73 @@
+
+
+
+
+student_list = ["Sathwika"]           
+subjects_list = ["Math", "Science", "English"]
+marks_list = [95, 88, 92]             
+mixed_list = [student_list[0], subjects_list, marks_list]  
+nested_list = [[subjects_list[0], marks_list[0]], 
+               [subjects_list[1], marks_list[1]], 
+               [subjects_list[2], marks_list[2]]]         
+
+student_tuple = ("Sathwika",)
+subjects_tuple = tuple(subjects_list)
+marks_tuple = tuple(marks_list)
+student_record = (student_tuple[0], subjects_tuple, marks_tuple)
+
+
+print("Student List:", student_list)
+print("Subjects List:", subjects_list)
+print("Marks List:", marks_list)
+print("Mixed List:", mixed_list)
+print("Nested List:", nested_list)
+
+print("Student Tuple:", student_tuple)
+print("Subjects Tuple:", subjects_tuple)
+print("Marks Tuple:", marks_tuple)
+print("Student Record Tuple:", student_record)
+
+print("First subject:", subjects_list[0])
+print("Last mark:", marks_list[-1])
+print("Slice of marks (first two):", marks_list[:2])
+print("Every second subject:", subjects_list[::2])
+
+print("First nested subject & mark:", nested_list[0][0], "-", nested_list[0][1])
+print("Last nested subject & mark:", nested_list[-1][0], "-", nested_list[-1][1])
+
+
+marks_list.append(89)                     
+print("After append (new mark 89):", marks_list)
+
+marks_list.insert(1, 97)                  
+print("After insert (97 at index 1):", marks_list)
+
+marks_list.remove(88)                    
+print("After remove (88):", marks_list)
+
+popped_mark = marks_list.pop()           
+print(f"After pop(): {marks_list} (Removed: {popped_mark})")
+
+marks_list.sort()
+print("After sort():", marks_list)
+
+marks_list.sort(reverse=True)
+print("After sort(reverse=True):", marks_list)
+
+marks_list.reverse()
+print("After reverse():", marks_list)
+
+
+marks_copy = marks_list.copy()
+print("Copied marks:", marks_copy)
+
+marks_copy.clear()
+print("After clear():", marks_copy)
+
+
+print("Number of subjects:", len(subjects_list))
+print("Is 'Math' in subjects list?", 'Math' in subjects_list)
+
+
+final_tuple = (student_tuple[0], subjects_tuple, tuple(marks_list))
+print("Final Student Tuple:", final_tuple)
